@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinner in the Sky Dubai — The Ultimate Sky Dining Experience</title>
+  <meta name="description" content="An absolute must-do in Dubai. Fine dining suspended 50 meters above the Dubai skyline. Book your once-in-a-lifetime sky dining experience.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- External Libraries -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-line"></span>
+        <p class="loader-text">DINNER IN THE SKY</p>
+        <span class="loader-line"></span>
+      </div>
+      <p class="loader-sub">DUBAI · EST. 2017</p>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+    <div class="loader-particles" id="loaderParticles"></div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <img src="https://dinnerinthesky.ae/images/dits-logo.png" alt="Dinner in the Sky" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="nav-logo-text" style="display:none">DITS</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="https://dinnerinthesky.ae/reservation/guest" class="nav-cta" target="_blank">Book Now</a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#experience" onclick="closeMobile()">Experience</a></li>
+        <li><a href="#menu" onclick="closeMobile()">Menu</a></li>
+        <li><a href="#pricing" onclick="closeMobile()">Pricing</a></li>
+        <li><a href="#gallery" onclick="closeMobile()">Gallery</a></li>
+        <li><a href="#faq" onclick="closeMobile()">FAQ</a></li>
+        <li><a href="https://dinnerinthesky.ae/reservation/guest" class="mobile-cta" target="_blank">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======== HERO SECTION ======== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <!-- Cinematic Dubai skyline using gradient + overlay -->
+      <div class="hero-img-layer" id="heroParallax"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-gradient-bottom"></div>
+    </div>
+
+    <!-- Floating particles -->
+    <canvas id="heroCanvas"></canvas>
+
+    <!-- Ticker top -->
+    <div class="hero-ticker">
+      <div class="ticker-inner">
+        <span>FORBES TOP 10 MOST UNUSUAL RESTAURANTS</span>
+        <span class="ticker-dot">✦</span>
+        <span>50 METERS ABOVE DUBAI</span>
+        <span class="ticker-dot">✦</span>
+        <span>SKYDIVE DUBAI · AL SFOUH</span>
+        <span class="ticker-dot">✦</span>
+        <span>4.8 GOOGLE RATING</span>
+        <span class="ticker-dot">✦</span>
+        <span>ONCE IN A LIFETIME EXPERIENCE</span>
+        <span class="ticker-dot">✦</span>
+        <span>FORBES TOP 10 MOST UNUSUAL RESTAURANTS</span>
+        <span class="ticker-dot">✦</span>
+        <span>50 METERS ABOVE DUBAI</span>
+        <span class="ticker-dot">✦</span>
+        <span>SKYDIVE DUBAI · AL SFOUH</span>
+        <span class="ticker-dot">✦</span>
+        <span>4.8 GOOGLE RATING</span>
+        <span class="ticker-dot">✦</span>
+      </div>
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+        <span class="badge-star">★ ★ ★ ★ ★</span>
+        <span class="badge-text">Forbes · Top 10 Most Unusual Restaurants</span>
+      </div>
+      <h1 class="hero-headline" data-aos="fade-up" data-aos-delay="300">
+        Dubai's Most<br>
+        <em>Extraordinary</em><br>
+        Dining Experience
+      </h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="500">
+        Fine dining suspended <strong>50 meters</strong> above the Dubai skyline.<br>
+        A three-course chef's experience unlike anything on earth.
+      </p>
+      <div class="hero-ctas" data-aos="fade-up" data-aos-delay="650">
+        <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-primary" target="_blank">
+          <span>Book Your Experience</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#experience" class="btn-ghost">
+          <span class="play-icon">▶</span>
+          <span>Discover More</span>
+        </a>
+      </div>
+
+      <!-- Floating stats -->
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+        <div class="stat">
+          <span class="stat-num">50m</span>
+          <span class="stat-label">Above Ground</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4.8</span>
+          <span class="stat-label">Google Rating</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">22</span>
+          <span class="stat-label">Guests Per Session</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">360°</span>
+          <span class="stat-label">Skyline Views</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ======== CONCEPT SECTION ======== -->
+  <section id="concept" class="section-dark">
+    <div class="container">
+      <div class="concept-grid">
+        <div class="concept-text" data-aos="fade-right" data-aos-duration="1000">
+          <p class="section-label">THE CONCEPT</p>
+          <h2 class="section-title">An Icon<br>Above the Clouds</h2>
+          <p class="section-body">
+            Selected by Forbes.com among the <em>10 most unusual restaurants in the world</em>, Dinner in the Sky redefines what a dining experience can be.
+          </p>
+          <p class="section-body">
+            Located at Skydive Dubai, a table for 22 guests is suspended by a crane 50 meters into the Dubai sky — while a live chef crafts your three-course meal in front of you, the iconic skyline unfolds in every direction.
+          </p>
+          <div class="concept-features">
+            <div class="feature-pill">
+              <span class="pill-icon">🏅</span>
+              <span>Forbes Top 10</span>
+            </div>
+            <div class="feature-pill">
+              <span class="pill-icon">👨‍🍳</span>
+              <span>Live Chef</span>
+            </div>
+            <div class="feature-pill">
+              <span class="pill-icon">🌆</span>
+              <span>Dubai Skyline</span>
+            </div>
+            <div class="feature-pill">
+              <span class="pill-icon">🎂</span>
+              <span>Special Events</span>
+            </div>
+          </div>
+          <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-gold" target="_blank">Reserve Your Seat</a>
+        </div>
+        <div class="concept-visual" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+          <div class="concept-img-wrap">
+            <img src="https://dinnerinthesky.ae/storage/32/conversions/top-activities-to-do-dubai-weekend-(3240)-display.jpg"
+                 alt="Dinner in the Sky Dubai aerial view"
+                 onerror="this.src='https://images.unsplash.com/photo-1549921296-3b0f9a35af35?w=800'">
+            <div class="concept-img-glow"></div>
+          </div>
+          <div class="concept-badge-float">
+            <span class="badge-num">50</span>
+            <span class="badge-unit">m</span>
+            <span class="badge-desc">above Dubai</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== EXPERIENCE TIMELINE ======== -->
+  <section id="experience" class="section-darker">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-label">THE JOURNEY</p>
+        <h2 class="section-title">Your Evening<br>in the Sky</h2>
+        <p class="section-subtitle">From arrival to descent, every moment is crafted for wonder.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="0">
+          <div class="timeline-icon">01</div>
+          <div class="timeline-content">
+            <h3>Arrival & Welcome</h3>
+            <p>Arrive at Skydive Dubai, Al Sfouh. Our concierge team welcomes you with champagne and prepares you for an experience of a lifetime.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="100">
+          <div class="timeline-icon">02</div>
+          <div class="timeline-content">
+            <h3>Safety Briefing</h3>
+            <p>Our expert team provides a comprehensive safety briefing. International safety certifications ensure your complete peace of mind before you ascend.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+          <div class="timeline-icon">03</div>
+          <div class="timeline-content">
+            <h3>Lift-Off</h3>
+            <p>Take your seat as the platform begins its majestic ascent. Watch Dubai transform below you as you rise 50 meters into the sky.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="300">
+          <div class="timeline-icon">04</div>
+          <div class="timeline-content">
+            <h3>Sky Dining</h3>
+            <p>Your private chef prepares an exquisite 3-course meal right before your eyes. The platform gently rotates, ensuring every guest savours every view.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+          <div class="timeline-icon">05</div>
+          <div class="timeline-content">
+            <h3>Golden Hour Views</h3>
+            <p>Palm Jumeirah, Burj Al Arab, Ain Dubai — the entire Dubai skyline bathed in golden light surrounds you as you dine.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="500">
+          <div class="timeline-icon">06</div>
+          <div class="timeline-content">
+            <h3>Dessert & Descent</h3>
+            <p>Finish with a divine dessert as the city lights below begin to sparkle. A graceful descent marks the end of a memory that will last forever.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== SKYLINE SHOWCASE ======== -->
+  <section id="skyline" class="section-full">
+    <div class="skyline-header" data-aos="fade-up">
+      <p class="section-label" style="text-align:center">THE VIEWS</p>
+      <h2 class="section-title" style="text-align:center">Dubai Like<br><em>You've Never Seen It</em></h2>
+    </div>
+    <div class="skyline-cards">
+      <div class="skyline-card" data-aos="fade-up" data-aos-delay="0">
+        <img src="https://images.unsplash.com/photo-1546412414-e1885259563a?w=600&q=80" alt="Palm Jumeirah aerial">
+        <div class="skyline-card-overlay">
+          <h3>Palm Jumeirah</h3>
+          <p>The world's most iconic man-made island</p>
+        </div>
+      </div>
+      <div class="skyline-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?w=600&q=80" alt="Dubai Marina skyline">
+        <div class="skyline-card-overlay">
+          <h3>Dubai Marina</h3>
+          <p>A glittering forest of luxury towers</p>
+        </div>
+      </div>
+      <div class="skyline-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai skyline sunset">
+        <div class="skyline-card-overlay">
+          <h3>Sunset Sessions</h3>
+          <p>The sky turns gold as you dine above it all</p>
+        </div>
+      </div>
+      <div class="skyline-card" data-aos="fade-up" data-aos-delay="300">
+        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600&q=80" alt="Dubai night skyline">
+        <div class="skyline-card-overlay">
+          <h3>Night Sessions</h3>
+          <p>A million lights beneath your feet</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== MENU SECTION ======== -->
+  <section id="menu" class="section-dark">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-label">THE CHEF'S TABLE</p>
+        <h2 class="section-title">A Menu Crafted<br>for the Skies</h2>
+        <p class="section-subtitle">Three exquisite courses prepared live by your private chef, 50 meters above Dubai.</p>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Starters -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="menu-card-header">
+            <span class="menu-course">I</span>
+            <h3>Starters</h3>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="menu-item-name">Arabic Mezze</div>
+              <div class="menu-item-desc">Hummus, Moutabel, Labneh, Tabouleh, Vine Leaves, Arabic Bread</div>
+            </div>
+            <div class="menu-divider">— or —</div>
+            <div class="menu-item">
+              <div class="menu-item-name">Fresh Burrata <span class="menu-tag">V</span></div>
+              <div class="menu-item-desc">Heirloom tomato, fresh Burrata, basil leaves, balsamic caviar, extra virgin olive oil</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mains -->
+        <div class="menu-card featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-card-header">
+            <span class="menu-course">II</span>
+            <h3>Main Courses</h3>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="menu-item-name">Penne Pesto <span class="menu-tag">V</span></div>
+              <div class="menu-item-desc">Cream sauce, pesto, cherry tomato, Parmesan, pine nuts</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-name">Pan Seared Salmon</div>
+              <div class="menu-item-desc">Puy lentil ragout, Mediterranean vegetables, cherry tomato salsa</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-name">Corn-fed Chicken Breast</div>
+              <div class="menu-item-desc">Cajun roast potato, mushroom leek blanquette, steamed vegetables</div>
+            </div>
+            <div class="menu-item highlight">
+              <div class="menu-item-name">Angus Beef Short Rib <span class="menu-tag chef">CHEF'S PICK</span></div>
+              <div class="menu-item-desc">Truffle mash, confit tomato, glazed carrot, truffle jus</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-card-header">
+            <span class="menu-course">III</span>
+            <h3>Desserts</h3>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="menu-item-name">Blueberry Cheesecake</div>
+              <div class="menu-item-desc">Cream Chantilly, blueberry compote, fresh berries, chocolate garnish</div>
+            </div>
+            <div class="menu-divider">— or —</div>
+            <div class="menu-item">
+              <div class="menu-item-name">Chocolate Dome</div>
+              <div class="menu-item-desc">Chocolate mud cake, chocolate dome, hot chocolate sauce, fresh berries</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cta" data-aos="fade-up">
+        <a href="https://dinnerinthesky.ae/our-menu" class="btn-ghost-gold" target="_blank">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PRICING SECTION ======== -->
+  <section id="pricing" class="section-darker">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-label">SESSIONS & PRICING</p>
+        <h2 class="section-title">Choose Your<br>Sky Session</h2>
+        <p class="section-subtitle">Six daily sessions. Each 90 minutes of pure sky dining. From AED 750 per person.</p>
+      </div>
+
+      <div class="pricing-tabs" data-aos="fade-up" data-aos-delay="100">
+        <button class="pricing-tab active" data-tab="weekday">Sun – Thu</button>
+        <button class="pricing-tab" data-tab="weekend">Fri – Sat</button>
+      </div>
+
+      <div class="pricing-grid" data-aos="fade-up" data-aos-delay="200">
+        <div class="pricing-card" data-session="1">
+          <div class="pricing-card-tag">Lunch</div>
+          <h4>Session 1</h4>
+          <p class="pricing-time">2:00 PM – 3:30 PM</p>
+          <div class="pricing-icon">☀️</div>
+          <div class="pricing-amount">
+            <span class="currency">AED</span>
+            <span class="amount">750</span>
+          </div>
+          <p class="pricing-usd">≈ USD 205 per person</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-pricing" target="_blank">Book This Session</a>
+        </div>
+        <div class="pricing-card" data-session="2">
+          <div class="pricing-card-tag">Afternoon</div>
+          <h4>Session 2</h4>
+          <p class="pricing-time">3:30 PM – 5:00 PM</p>
+          <div class="pricing-icon">🌤️</div>
+          <div class="pricing-amount">
+            <span class="currency">AED</span>
+            <span class="amount">750</span>
+          </div>
+          <p class="pricing-usd">≈ USD 205 per person</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-pricing" target="_blank">Book This Session</a>
+        </div>
+        <div class="pricing-card popular" data-session="3">
+          <div class="pricing-popular-badge">Most Popular</div>
+          <div class="pricing-card-tag">Sunset</div>
+          <h4>Session 3</h4>
+          <p class="pricing-time">5:00 PM – 6:30 PM</p>
+          <div class="pricing-icon">🌅</div>
+          <div class="pricing-amount">
+            <span class="currency">AED</span>
+            <span class="amount">750</span>
+          </div>
+          <p class="pricing-usd">≈ USD 205 per person</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-pricing-gold" target="_blank">Book This Session</a>
+        </div>
+        <div class="pricing-card" data-session="4">
+          <div class="pricing-card-tag">Dinner</div>
+          <h4>Session 4</h4>
+          <p class="pricing-time">6:30 PM – 8:00 PM</p>
+          <div class="pricing-icon">🌃</div>
+          <div class="pricing-amount">
+            <span class="currency">AED</span>
+            <span class="amount">750</span>
+          </div>
+          <p class="pricing-usd">≈ USD 205 per person</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-pricing" target="_blank">Book This Session</a>
+        </div>
+        <div class="pricing-card" data-session="5">
+          <div class="pricing-card-tag">Dinner</div>
+          <h4>Session 5</h4>
+          <p class="pricing-time">8:00 PM – 9:30 PM</p>
+          <div class="pricing-icon">🌉</div>
+          <div class="pricing-amount">
+            <span class="currency">AED</span>
+            <span class="amount">750</span>
+          </div>
+          <p class="pricing-usd">≈ USD 205 per person</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-pricing" target="_blank">Book This Session</a>
+        </div>
+        <div class="pricing-card" data-session="6">
+          <div class="pricing-card-tag">Late Dinner</div>
+          <h4>Session 6</h4>
+          <p class="pricing-time">9:30 PM – 11:00 PM</p>
+          <div class="pricing-icon">🌌</div>
+          <div class="pricing-amount">
+            <span class="currency">AED</span>
+            <span class="amount">750</span>
+          </div>
+          <p class="pricing-usd">≈ USD 205 per person</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-pricing" target="_blank">Book This Session</a>
+        </div>
+      </div>
+
+      <p class="pricing-note" data-aos="fade-up">* All prices exclude 5% VAT. Final charge in UAE Dirhams (AED).</p>
+
+      <!-- Special Occasions -->
+      <div class="occasions-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="occasion-card">
+          <div class="occasion-icon">🎂</div>
+          <h4>Birthdays</h4>
+          <p>Celebrate your special day 50 meters above Dubai with our bespoke birthday packages.</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" target="_blank">Enquire →</a>
+        </div>
+        <div class="occasion-card">
+          <div class="occasion-icon">💍</div>
+          <h4>Anniversaries</h4>
+          <p>Treat your loved one to a moment that transcends the ordinary. The skyline as your backdrop.</p>
+          <a href="https://dinnerinthesky.ae/reservation/guest" target="_blank">Enquire →</a>
+        </div>
+        <div class="occasion-card">
+          <div class="occasion-icon">🥂</div>
+          <h4>Special Occasions</h4>
+          <p>Proposals, corporate events, brand activations — we make every celebration unforgettable.</p>
+          <a href="https://dinnerinthesky.ae/corporate" target="_blank">Enquire →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== SOCIAL / VIRAL SECTION ======== -->
+  <section id="gallery" class="section-dark social-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-label">AS SEEN ON</p>
+        <h2 class="section-title">The World Is<br><em>Watching</em></h2>
+        <p class="section-subtitle">Join thousands who've dined above the Dubai skyline and shared the moment.</p>
+      </div>
+
+      <div class="hashtag-strip" data-aos="fade-up" data-aos-delay="100">
+        <span class="hashtag">#DinnerInTheSky</span>
+        <span class="hashtag">#DubaiLuxury</span>
+        <span class="hashtag">#SkyDining</span>
+        <span class="hashtag">#DubaiExperience</span>
+        <span class="hashtag">#OnceInALifetime</span>
+      </div>
+
+      <div class="social-mosaic" data-aos="fade-up" data-aos-delay="200">
+        <div class="social-big">
+          <img src="https://dinnerinthesky.ae/storage/32/conversions/top-activities-to-do-dubai-weekend-(3240)-display.jpg"
+               alt="Dinner in the Sky Experience"
+               onerror="this.src='https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600'">
+          <div class="social-overlay">
+            <span>📸 @DinnerInTheSkyUAE</span>
+          </div>
+        </div>
+        <div class="social-small-col">
+          <div class="social-small">
+            <img src="https://dinnerinthesky.ae/storage/33/conversions/dinner-in-the-sky-dubai-events-display.jpg"
+                 alt="Sky dining Dubai"
+                 onerror="this.src='https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400'">
+            <div class="social-overlay"><span>❤️ 4.2k</span></div>
+          </div>
+          <div class="social-small">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80"
+                 alt="Fine dining sky">
+            <div class="social-overlay"><span>❤️ 3.8k</span></div>
+          </div>
+          <div class="social-small">
+            <img src="https://images.unsplash.com/photo-1546412414-e1885259563a?w=400&q=80"
+                 alt="Dubai Palm aerial">
+            <div class="social-overlay"><span>❤️ 6.1k</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-follow" data-aos="fade-up">
+        <a href="https://www.instagram.com/DinnerInTheSkyUAE/" class="btn-social" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Follow @DinnerInTheSkyUAE
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== TESTIMONIALS ======== -->
+  <section id="testimonials" class="section-darker">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-label">GUEST REVIEWS</p>
+        <h2 class="section-title">What Our Guests<br>Are Saying</h2>
+      </div>
+
+      <div class="ratings-strip" data-aos="fade-up" data-aos-delay="100">
+        <div class="rating-badge">
+          <img src="https://dinnerinthesky.ae/images/icons/google-g-icon.png" alt="Google" onerror="this.style.display='none'">
+          <span class="rating-platform">Google</span>
+          <span class="rating-stars">★★★★★</span>
+          <span class="rating-score">4.8</span>
+        </div>
+        <div class="rating-badge">
+          <img src="https://dinnerinthesky.ae/images/icons/tripadvisor-logo.png" alt="TripAdvisor" onerror="this.style.display='none'">
+          <span class="rating-platform">TripAdvisor</span>
+          <span class="rating-stars">★★★★½</span>
+          <span class="rating-score">4.5</span>
+        </div>
+        <div class="rating-badge">
+          <span class="rating-platform">GetYourGuide</span>
+          <span class="rating-stars">★★★★★</span>
+          <span class="rating-score">4.8</span>
+        </div>
+        <div class="rating-badge">
+          <span class="rating-platform">Groupon</span>
+          <span class="rating-stars">★★★★</span>
+          <span class="rating-score">4.3</span>
+        </div>
+      </div>
+
+      <div class="swiper testimonials-swiper" data-aos="fade-up" data-aos-delay="200">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-quote">"So much fun. Was nervous at first but the staff made me feel so comfortable. They are very helpful and fun. Food was good as well. The views are amazing."</p>
+              <div class="t-author">
+                <div class="t-avatar">SP</div>
+                <div>
+                  <strong>Samantha Powell</strong>
+                  <span>Google Reviews</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-quote">"It's the best!! I would do it all over again. The experience, the views, vibes and food were superb. Worth every penny."</p>
+              <div class="t-author">
+                <div class="t-avatar">LP</div>
+                <div>
+                  <strong>Leo P</strong>
+                  <span>TripAdvisor</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-quote">"An amazing experience. A lovely dinner with my wife 50 meters above in the sky. The food was just amazing. The staff were professional. Highly recommended."</p>
+              <div class="t-author">
+                <div class="t-avatar">AT</div>
+                <div>
+                  <strong>Ahmad Tamimi</strong>
+                  <span>Google Reviews</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-quote">"Dinner in the Sky is a must-try; at least once. For visitors and tourists, it's a no-brainer: get your tickets and go. An absolute must-do."</p>
+              <div class="t-author">
+                <div class="t-avatar">PR</div>
+                <div>
+                  <strong>Paolo Rossetti</strong>
+                  <span>Google Reviews</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-quote">"Our dinner in the sky experience was out of this world. Entertainment was great, food was cooked to perfection and the staff were so friendly. I'd recommend without hesitation."</p>
+              <div class="t-author">
+                <div class="t-avatar">AN</div>
+                <div>
+                  <strong>Akhir Nisa</strong>
+                  <span>GetYourGuide</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-quote">"Once you're in the air, you really don't notice the height. The food was so delicious — the hummus was out of this world. Great music, friendly staff. A must-do experience."</p>
+              <div class="t-author">
+                <div class="t-avatar">FB</div>
+                <div>
+                  <strong>farahb578</strong>
+                  <span>TripAdvisor</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination testimonial-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FAQ SECTION ======== -->
+  <section id="faq" class="section-dark">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-label">PEACE OF MIND</p>
+        <h2 class="section-title">Everything You<br>Need to Know</h2>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="0">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Is it safe to dine 50 meters in the sky?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Absolutely. Dinner in the Sky operates under strict international safety certifications. All guests are secured with professional-grade harnesses, and our team conducts rigorous safety briefings before every lift. The crane and platform are regularly inspected by independent safety authorities.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="50">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>What happens if the weather is bad?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Guest safety is always our priority. If weather conditions are unsuitable for lifting (high winds, rain), sessions are postponed and guests are offered the option to reschedule at no extra charge. Our team monitors conditions closely throughout the day.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>What is the dress code?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Smart casual is recommended. We encourage our guests to dress elegantly for this exclusive experience. Extremely formal wear (very long gowns, etc.) may be uncomfortable in the harness, but smart casual to business casual is perfect.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="150">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Can I book for a special occasion?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Yes! We specialize in birthdays, anniversaries, proposals, and corporate events. We have bespoke packages for every celebration. Simply mention your occasion when booking and our team will personalize the experience for you.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>What is the cancellation policy?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Reservations can be rescheduled up to 48 hours before the session. Please review our full terms and conditions on our website for cancellation and refund policies. We also offer gift vouchers that can be used on any available date.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="250">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Where is Dinner in the Sky located?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>We are located at Skydive Dubai, Al Sfouh, Dubai, UAE. It's a beautiful open area with stunning views of the Palm Jumeirah and Dubai Marina — even before you ascend. Ample parking is available on site.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>How many guests per session?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Each session accommodates up to 22 guests seated around the platform. This intimate setting ensures personalized service from the chef and crew, and a private luxury atmosphere above the city.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="350">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Are vegetarian / dietary options available?</span>
+            <span class="faq-arrow">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Yes. Our menu includes vegetarian options (clearly marked V) and we can accommodate dietary requirements when notified in advance. Please mention any allergies or dietary needs when making your reservation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== BOOKING CTA SECTION ======== -->
+  <section id="booking" class="section-cta">
+    <div class="cta-bg"></div>
+    <canvas id="ctaCanvas"></canvas>
+    <div class="cta-content" data-aos="fade-up">
+      <p class="section-label" style="text-align:center; color: var(--gold)">THE RESERVATION</p>
+      <h2 class="cta-title">Your Table<br>Above the World<br><em>Awaits</em></h2>
+      <p class="cta-sub">AED 750 per person · Six daily sessions · Skydive Dubai</p>
+      <div class="cta-actions">
+        <a href="https://dinnerinthesky.ae/reservation/guest" class="btn-primary-large" target="_blank">
+          Reserve Your Sky Table
+        </a>
+        <a href="https://dinnerinthesky.ae/gift" class="btn-ghost-large" target="_blank">
+          🎁 Buy as a Gift
+        </a>
+      </div>
+      <p class="cta-contact">
+        Questions? Call us: <a href="tel:+97158819 3296">+971 58 819 3296</a> · 
+        <a href="mailto:info@dinnerinthesky.ae">info@dinnerinthesky.ae</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer id="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="https://dinnerinthesky.ae/images/dits-logo.png" alt="Dinner in the Sky"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="footer-logo-text" style="display:none">DINNER IN THE SKY</span>
+        <p>Dubai's most extraordinary dining experience. 50 meters above the skyline.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/DinnerInTheSkyUAE/" target="_blank" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/DinnerInTheSkyUAE/" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>The Experience</h5>
+          <a href="https://dinnerinthesky.ae/price-list" target="_blank">Pricing</a>
+          <a href="https://dinnerinthesky.ae/our-menu" target="_blank">Chef's Menu</a>
+          <a href="https://dinnerinthesky.ae/our-gallery" target="_blank">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h5>The Company</h5>
+          <a href="https://dinnerinthesky.ae/about" target="_blank">About Us</a>
+          <a href="https://dinnerinthesky.ae/corporate" target="_blank">Corporate Events</a>
+          <a href="https://dinnerinthesky.ae/safety-and-security" target="_blank">Safety & Security</a>
+        </div>
+        <div class="footer-col">
+          <h5>Reservations</h5>
+          <a href="https://dinnerinthesky.ae/reservation/guest" target="_blank">Book Now</a>
+          <a href="https://dinnerinthesky.ae/gift" target="_blank">Buy as a Gift</a>
+          <a href="https://dinnerinthesky.ae/reschedule" target="_blank">Reschedule</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+97158819 3296">+971 58 819 3296</a>
+          <a href="mailto:info@dinnerinthesky.ae">info@dinnerinthesky.ae</a>
+          <p class="footer-address">Al Sfouh · Skydive Dubai<br>Dubai, UAE</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Dinner in the Sky Dubai. All Rights Reserved.</p>
+      <div class="footer-legal">
+        <a href="https://dinnerinthesky.ae/terms-and-conditions" target="_blank">Terms & Conditions</a>
+        <a href="https://dinnerinthesky.ae/frequently-asked-questions" target="_blank">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
